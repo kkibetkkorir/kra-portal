@@ -1,0 +1,115 @@
+# KRA Services Portal
+
+A comprehensive web application for Kenya Revenue Authority (KRA) services, featuring tax guides, filing assistance, and account management.
+
+## Features
+
+### Authentication & Account Management
+- **Firebase Authentication**: Secure user registration and login
+- **User Profiles**: Comprehensive profile management with KRA PIN integration
+- **Protected Routes**: Secure access to user-specific content
+- **Account Settings**: Profile updates, password changes, and account deletion
+
+### Tax Services
+- **Tax Guides**: Comprehensive guides for various tax types
+- **Filing Assistance**: Step-by-step guidance for tax returns
+- **Payment Integration**: Multiple payment methods support
+- **Compliance Tools**: Tax compliance certificate guidance
+
+### User Experience
+- **Responsive Design**: Mobile-first approach with bottom navigation
+- **Modern UI**: Clean, professional interface following KRA branding
+- **Interactive Components**: Dynamic forms and calculators
+- **Search & Filtering**: Easy content discovery
+
+## Firebase Setup
+
+To set up Firebase for this project:
+
+1. **Create a Firebase Project**:
+   - Go to [Firebase Console](https://console.firebase.google.com/)
+   - Click "Create a project"
+   - Follow the setup wizard
+
+2. **Enable Authentication**:
+   - In your Firebase project, go to Authentication
+   - Click "Get started"
+   - Enable "Email/Password" sign-in method
+
+3. **Set up Firestore**:
+   - Go to Firestore Database
+   - Click "Create database"
+   - Choose "Start in test mode" for development
+
+4. **Get Configuration**:
+   - Go to Project Settings (gear icon)
+   - Scroll down to "Your apps"
+   - Click the web icon to add a web app
+   - Copy the configuration object
+
+5. **Update Configuration**:
+   - Replace the placeholder values in `src/config/firebase.js` with your actual Firebase configuration
+
+## Installation
+
+```bash
+# Install dependencies
+npm install
+
+# Start development server
+npm run dev
+```
+
+## Project Structure
+
+```
+src/
+├── components/
+│   ├── common.jsx          # Header, Footer, BottomNav components
+│   └── ProtectedRoute.jsx  # Route protection component
+├── contexts/
+│   └── AuthContext.jsx     # Firebase authentication context
+├── config/
+│   └── firebase.js         # Firebase configuration
+├── pages/
+│   ├── Home.jsx           # Landing page
+│   ├── Login.jsx          # User login
+│   ├── Register.jsx       # User registration
+│   ├── Dashboard.jsx      # User dashboard
+│   ├── AccountSettings.jsx # Account management
+│   ├── Blog.jsx           # Tax blog and resources
+│   ├── Guides.jsx         # Tax guides listing
+│   └── [Various tax guides]
+└── App.jsx                # Main application component
+```
+
+## Authentication Flow
+
+1. **Registration**: Users create accounts with email/password and profile information
+2. **Login**: Secure authentication with error handling
+3. **Profile Management**: Users can update their information and preferences
+4. **Protected Routes**: Certain pages require authentication
+5. **Logout**: Secure session termination
+
+## Technologies Used
+
+- **React 19**: Modern React with hooks
+- **React Router**: Client-side routing
+- **Firebase**: Authentication and database
+- **CSS3**: Custom styling with CSS variables
+- **Font Awesome**: Icons and visual elements
+
+## Development
+
+The application uses Vite for fast development and building. All components are modular and follow React best practices.
+
+### Key Features:
+- Real-time authentication state management
+- Persistent user sessions
+- Comprehensive error handling
+- Mobile-responsive design
+- Accessible UI components
+
+## Deployment
+
+The application is ready for deployment to any static hosting service. Firebase configuration should be updated with production values before deployment.
